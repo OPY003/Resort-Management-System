@@ -1,0 +1,338 @@
+# depslib dependency file v1.0
+1767984638 source:e:\project\resort_management _system\resortmanagement\billing.c
+	"billing.h"
+	<stdio.h>
+	<string.h>
+	<stdint.h>
+	<inttypes.h>
+
+1767981264 e:\project\resort_management _system\resortmanagement\billing.h
+	<stdint.h>
+
+1767982357 source:e:\project\resort_management _system\resortmanagement\checkout.c
+	"checkout.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+
+1767982211 e:\project\resort_management _system\resortmanagement\checkout.h
+	<stdint.h>
+	<stddef.h>
+	"room.h"
+
+1767983059 e:\project\resort_management _system\resortmanagement\room.h
+	<stdint.h>
+
+1767984956 source:e:\project\resort_management _system\resortmanagement\data_writer.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<direct.h>
+	<sys/stat.h>
+	<sys/types.h>
+	"config.h"
+	"room.h"
+	"guest.h"
+
+1767982433 e:\project\resort_management _system\resortmanagement\config.h
+
+1767982610 e:\project\resort_management _system\resortmanagement\guest.h
+	<stdint.h>
+	"config.h"
+
+1767982549 source:e:\project\resort_management _system\resortmanagement\fileio.c
+	"fileio.h"
+	<stdio.h>
+	<errno.h>
+	<string.h>
+
+1767982547 e:\project\resort_management _system\resortmanagement\fileio.h
+	<stddef.h>
+	"room.h"
+	"guest.h"
+	"checkin.h"
+	"reservation.h"
+	"login.h"
+	"resort.h"
+	"checkout.h"
+	"billing.h"
+
+1767981446 e:\project\resort_management _system\resortmanagement\checkin.h
+	<stdint.h>
+	<stdlib.h>
+	"room.h"
+	"guest.h"
+
+1767982921 e:\project\resort_management _system\resortmanagement\reservation.h
+	<stdint.h>
+
+1767982721 e:\project\resort_management _system\resortmanagement\login.h
+	<stdint.h>
+	"config.h"
+
+1767982997 e:\project\resort_management _system\resortmanagement\resort.h
+	<stdint.h>
+	"config.h"
+
+1767982647 source:e:\project\resort_management _system\resortmanagement\guest.c
+	<string.h>
+	"guest.h"
+
+1767982884 source:e:\project\resort_management _system\resortmanagement\reservation.c
+	"reservation.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1767982970 source:e:\project\resort_management _system\resortmanagement\resort.c
+	<string.h>
+	"resort.h"
+
+1767983030 source:e:\project\resort_management _system\resortmanagement\room.c
+	<string.h>
+	"room.h"
+	"config.h"
+
+1767983118 source:e:\project\resort_management _system\resortmanagement\type.c
+	"types.h"
+	<string.h>
+	<time.h>
+	<stdio.h>
+
+1767983192 e:\project\resort_management _system\resortmanagement\types.h
+	<stdint.h>
+	<stdbool.h>
+
+1767983569 source:e:\project\resort_management _system\resortmanagement\checkin.c
+	"checkin.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+
+1767983569 source:e:\project\resort_management _system\resortmanagement\login.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"login.h"
+	"config.h"
+
+1767984797 source:e:\project\resort_management _system\resortmanagement\main.c
+	"fileio.h"
+	"menu.h"
+	"login.h"
+	"guest.h"
+	"room.h"
+	"reservation.h"
+	"checkin.h"
+	"checkout.h"
+	"billing.h"
+	"resort.h"
+	"config.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<errno.h>
+	<direct.h>
+	<sys/stat.h>
+	<sys/types.h>
+
+1767982815 e:\project\resort_management _system\resortmanagement\menu.h
+	"resort.h"
+	"room.h"
+	"guest.h"
+	"login.h"
+	"config.h"
+
+1767983569 source:e:\project\resort_management _system\resortmanagement\menu.c
+	"menu.h"
+	"login.h"
+	"resort.h"
+	"room.h"
+	"guest.h"
+	"reservation.h"
+	"checkin.h"
+	"checkout.h"
+	"billing.h"
+	"config.h"
+	<stdio.h>
+	<string.h>
+	<stdint.h>
+
+1767984638 source:c:\users\user\downloads\resort_management _system\resortmanagement\billing.c
+	"billing.h"
+	<stdio.h>
+	<string.h>
+	<stdint.h>
+	<inttypes.h>
+
+1767981264 c:\users\user\downloads\resort_management _system\resortmanagement\billing.h
+	<stdint.h>
+
+1768064504 source:c:\users\user\downloads\resort_management _system\resortmanagement\checkin.c
+	"checkin.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+
+1768064504 c:\users\user\downloads\resort_management _system\resortmanagement\checkin.h
+	<stdint.h>
+	<stdlib.h>
+	"room.h"
+	"guest.h"
+
+1768064791 c:\users\user\downloads\resort_management _system\resortmanagement\room.h
+	<stdint.h>
+	<stddef.h>
+
+1768064562 c:\users\user\downloads\resort_management _system\resortmanagement\guest.h
+	<stdint.h>
+	<stddef.h>
+	"config.h"
+
+1767982433 c:\users\user\downloads\resort_management _system\resortmanagement\config.h
+
+1768064747 source:c:\users\user\downloads\resort_management _system\resortmanagement\checkout.c
+	"checkout.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdint.h>
+	<stddef.h>
+	"config.h"
+	"billing.h"
+	<time.h>
+
+1768059703 c:\users\user\downloads\resort_management _system\resortmanagement\checkout.h
+	<stdint.h>
+	<stddef.h>
+	"room.h"
+
+1768065209 source:c:\users\user\downloads\resort_management _system\resortmanagement\data_writer.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<errno.h>
+	<direct.h>
+	<sys/stat.h>
+	<sys/types.h>
+	"config.h"
+	"room.h"
+	"guest.h"
+
+1768064368 source:c:\users\user\downloads\resort_management _system\resortmanagement\fileio.c
+	"fileio.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stddef.h>
+
+1768059674 c:\users\user\downloads\resort_management _system\resortmanagement\fileio.h
+	<stddef.h>
+	<stdint.h>
+	"room.h"
+	"guest.h"
+	"checkin.h"
+	"reservation.h"
+	"login.h"
+	"resort.h"
+	"checkout.h"
+	"billing.h"
+
+1768064837 c:\users\user\downloads\resort_management _system\resortmanagement\reservation.h
+	<stdint.h>
+
+1767982721 c:\users\user\downloads\resort_management _system\resortmanagement\login.h
+	<stdint.h>
+	"config.h"
+
+1767982997 c:\users\user\downloads\resort_management _system\resortmanagement\resort.h
+	<stdint.h>
+	"config.h"
+
+1768064562 source:c:\users\user\downloads\resort_management _system\resortmanagement\guest.c
+	<stdio.h>
+	<string.h>
+	"guest.h"
+
+1768059756 source:c:\users\user\downloads\resort_management _system\resortmanagement\login.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"login.h"
+	"config.h"
+
+1768063895 source:c:\users\user\downloads\resort_management _system\resortmanagement\main.c
+	"fileio.h"
+	"menu.h"
+	"login.h"
+	"guest.h"
+	"room.h"
+	"reservation.h"
+	"checkin.h"
+	"checkout.h"
+	"billing.h"
+	"resort.h"
+	"config.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<errno.h>
+	<direct.h>
+	<sys/stat.h>
+	<sys/types.h>
+
+1767982815 c:\users\user\downloads\resort_management _system\resortmanagement\menu.h
+	"resort.h"
+	"room.h"
+	"guest.h"
+	"login.h"
+	"config.h"
+
+1768059739 source:c:\users\user\downloads\resort_management _system\resortmanagement\menu.c
+	"menu.h"
+	"login.h"
+	"resort.h"
+	"room.h"
+	"guest.h"
+	"reservation.h"
+	"checkin.h"
+	"checkout.h"
+	"billing.h"
+	"config.h"
+	<stdio.h>
+	<string.h>
+	<stdint.h>
+
+1768059689 source:c:\users\user\downloads\resort_management _system\resortmanagement\reservation.c
+	"reservation.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1767982970 source:c:\users\user\downloads\resort_management _system\resortmanagement\resort.c
+	<string.h>
+	"resort.h"
+
+1767983118 source:c:\users\user\downloads\resort_management _system\resortmanagement\type.c
+	"types.h"
+	<string.h>
+	<time.h>
+	<stdio.h>
+
+1767983192 c:\users\user\downloads\resort_management _system\resortmanagement\types.h
+	<stdint.h>
+	<stdbool.h>
+
+1768059659 source:c:\users\user\downloads\resort_management _system\resortmanagement\room.c
+	<string.h>
+	<stdio.h>
+	"room.h"
+	"config.h"
+
